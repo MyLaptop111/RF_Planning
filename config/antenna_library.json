@@ -1,0 +1,70 @@
+{
+ "format": "rfp-antenna-library",
+ "schema_version": 1,
+ "antennas": [
+  {
+   "name": "Generic 65deg sector (placeholder)",
+   "make": "",
+   "description": "Generic 3-sector macro antenna, 3GPP-style parametric pattern",
+   "kind": "parametric_3gpp",
+   "gain_dbi": 17.0,
+   "horizontal_beamwidth_deg": 65.0,
+   "vertical_beamwidth_deg": 10.0,
+   "front_to_back_db": 30.0,
+   "sidelobe_attenuation_db": 20.0,
+   "reference_electrical_tilt_deg": 0.0,
+   "electrical_tilt_min_deg": 0.0,
+   "electrical_tilt_max_deg": 15.0,
+   "source": "Parameters carried over from RF Planner V3 defaults (HBW 65 / VBW 10, A_m 30, SLA_v 20); 3GPP-style formula. Standard values to VERIFY (TR 36.814 vs TR 38.901). Placeholder until a real vendor pattern is imported.",
+   "notes": []
+  },
+  {
+   "name": "Generic 33deg sector (placeholder)",
+   "make": "",
+   "description": "Generic 6-sector antenna (assumed typical values)",
+   "kind": "parametric_3gpp",
+   "gain_dbi": 20.0,
+   "horizontal_beamwidth_deg": 33.0,
+   "vertical_beamwidth_deg": 10.0,
+   "front_to_back_db": 30.0,
+   "sidelobe_attenuation_db": 20.0,
+   "reference_electrical_tilt_deg": 0.0,
+   "electrical_tilt_min_deg": 0.0,
+   "electrical_tilt_max_deg": 15.0,
+   "source": "Parameters carried over from RF Planner V3 defaults (HBW 65 / VBW 10, A_m 30, SLA_v 20); 3GPP-style formula. Standard values to VERIFY (TR 36.814 vs TR 38.901). Placeholder until a real vendor pattern is imported.",
+   "notes": []
+  },
+  {
+   "name": "Generic omni (placeholder)",
+   "make": "",
+   "description": "Generic omni (assumed typical values); horizontal pattern flat, vertical pattern applies",
+   "kind": "parametric_3gpp",
+   "gain_dbi": 10.0,
+   "horizontal_beamwidth_deg": 360.0,
+   "vertical_beamwidth_deg": 10.0,
+   "front_to_back_db": 30.0,
+   "sidelobe_attenuation_db": 20.0,
+   "reference_electrical_tilt_deg": 0.0,
+   "electrical_tilt_min_deg": 0.0,
+   "electrical_tilt_max_deg": 15.0,
+   "source": "Parameters carried over from RF Planner V3 defaults (HBW 65 / VBW 10, A_m 30, SLA_v 20); 3GPP-style formula. Standard values to VERIFY (TR 36.814 vs TR 38.901). Placeholder until a real vendor pattern is imported.",
+   "notes": []
+  },
+  {
+   "name": "Legacy parametric pattern (RF Planner V3)",
+   "make": "",
+   "description": "Reproduces rf_engine.antenna.sector_pattern_db for mechanical tilt 0 (verified by test)",
+   "kind": "parametric_3gpp",
+   "gain_dbi": 17.0,
+   "horizontal_beamwidth_deg": 65.0,
+   "vertical_beamwidth_deg": 10.0,
+   "front_to_back_db": 30.0,
+   "sidelobe_attenuation_db": 20.0,
+   "reference_electrical_tilt_deg": 0.0,
+   "electrical_tilt_min_deg": 0.0,
+   "electrical_tilt_max_deg": 15.0,
+   "source": "Parameters carried over from RF Planner V3 defaults (HBW 65 / VBW 10, A_m 30, SLA_v 20); 3GPP-style formula. Standard values to VERIFY (TR 36.814 vs TR 38.901). Placeholder until a real vendor pattern is imported.",
+   "notes": []
+  }
+ ]
+}
